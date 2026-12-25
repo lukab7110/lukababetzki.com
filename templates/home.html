@@ -51,6 +51,14 @@
 
     .avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; }
     .bio { max-width: 45ch; font-style: italic; font-size: 16px; line-height: 1.6; }
+
+    .hackthebox {
+      width: 1em;
+      height: 1em;
+      background: #9FEF00;
+      -webkit-mask: url("https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/hackthebox.svg") center / contain no-repeat;
+      mask: url("https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/hackthebox.svg") center / contain no-repeat;
+    }
   </style>
 </head>
 <body>
@@ -63,9 +71,12 @@
       <span aria-hidden="true">]</span>
     </h1>
 
-    <p class="bio">Write a short description of who you are and what you do.</p>
+    <p class="bio">Write a short description here.</p>
 
     <div class="links">
+      <a href="https://profile.hackthebox.com/profile/019c6c9f-ce53-72c7-9f24-57db9858a37b" aria-label="Hack The Box">
+        <i class="hackthebox" aria-hidden="true"></i>
+      </a>
       <a href="https://github.com/lukab7110" aria-label="GitHub">
         <i class="fa-brands fa-github" aria-hidden="true"></i>
       </a>
