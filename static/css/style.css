@@ -1,0 +1,95 @@
+/* ── Branding  ─────────────────── */
+:root {
+  --bg: #1c1c1c;
+  --text: #e5e5e5;
+  color-scheme: dark;
+}
+
+/* ── Base ────────────────────────────────── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--text); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+/* ── Layout ──────────────────────────────── */
+header, main {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+
+nav, .links { display: flex; flex-wrap: wrap; gap: 1rem; }
+nav a { color: var(--text); font-weight: bold; }
+
+nav a + a::before,
+.links a + a::before {
+  content: "|";
+  color: var(--text);
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+main { padding-top: 4rem; }
+p { margin: 2rem 0; }
+
+/* ── 404 ─────────────────────────────────── */
+pre {
+  font-size: clamp(0.9rem, 3vw, 1.5rem);
+  line-height: 1.15;
+  margin-bottom: 2.5rem;
+  overflow-x: auto;
+}
+
+h1 {
+  font-size: 1.25rem;
+  border-left: 3px solid var(--text);
+  margin-left: -1rem;
+  padding: 0.5rem 0 0.5rem calc(1rem - 3px);
+}
+
+/* ── Home ────────────────────────────────── */
+.home {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font-family: "Source Code Pro", ui-monospace, monospace;
+}
+
+.home main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+  padding: 1rem;
+}
+
+.home h1 {
+  display: flex;
+  gap: 2ch;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.home .links { gap: 14px; font-size: 28px; line-height: 1; }
+.home .links a + a::before { content: none; }
+.home a:hover { text-decoration: none; }
+
+.home .blog {
+  width: 197px;
+  border: 1px solid var(--text);
+  text-align: center;
+  font-size: 18px;
+}
+
+.home .blog:hover { background: var(--text); color: var(--bg); }

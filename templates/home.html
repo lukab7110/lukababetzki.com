@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>lukababetzki.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root { --bg: #1c1c1c; --text: #e5e5e5; color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Source Code Pro", ui-monospace, monospace;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 26px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    h1 { display: flex; gap: 2ch; font-size: clamp(16px, 5vw, 22px); font-weight: 400; }
+    a { color: var(--text); text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+
+    .links { display: flex; gap: 14px; font-size: 28px; line-height: 1; }
+    .links i { display: block; }
+
+    /* brand colours; the white patch fills the cut-out lettering */
+    .fa-github { color: #FFFFFF; }
+    .fa-linkedin { color: #0A66C2; background: linear-gradient(#FFFFFF, #FFFFFF) center / 70% 70% no-repeat; }
+    .fa-mastodon { color: #6364FF; background: linear-gradient(#FFFFFF, #FFFFFF) center / 55% 55% no-repeat; }
+
+    .blog { width: 197px; border: 1px solid var(--text); font-size: 18px; line-height: 1.5; }
+    .blog:hover { background: var(--text); color: var(--bg); }
+
+    .avatar { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; }
+    .bio { max-width: 45ch; font-style: italic; font-size: 16px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="avatar" src="/static/images/avatar.png" alt="Profile photo" width="128" height="128">
+
+    <h1>
+      <span aria-hidden="true">[</span>
+      lukababetzki.com
+      <span aria-hidden="true">]</span>
+    </h1>
+
+    <p class="bio">Short description here.</p>
+
+    <div class="links">
+      <a href="https://github.com/YOUR-USERNAME" aria-label="GitHub">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/YOUR-USERNAME" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+      </a>
+      <a href="https://mastodon.social/@YOUR-USERNAME" aria-label="Mastodon" rel="me">
+        <i class="fa-brands fa-mastodon" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <a class="blog" href="/blog">blog</a>
+  </main>
+</body>
+</html>
